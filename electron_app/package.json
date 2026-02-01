@@ -1,0 +1,29 @@
+{
+  "name": "ruturajhello",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.ruturaj.hello",
+    "productName": "PopupApp",
+    "win": {
+      "target": "nsis"
+    },
+    "protocols": [
+      {
+        "name": "Ruturaj Hello App",
+        "schemes": ["ruturajhello"]
+      }
+    ]
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^26.4.0"
+  }
+}

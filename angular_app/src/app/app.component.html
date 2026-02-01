@@ -1,0 +1,23 @@
+<!-- document pip code below -->
+<button (click)="openDocumentPiP()">
+  Open Document PIP
+</button>
+
+<div>
+  <h2>Message from PIP:</h2> : {{ pipMessage }}
+</div>
+
+
+<button (click)="downloadDesktopApp()">
+  Download Desktop App
+</button>
+
+<!-- electron code below -->
+<h2>Message from Electron:</h2>
+<div>
+  <h2>Message:</h2> : {{ electronMessage }}
+</div>
+
+
+<textarea #cmdInput placeholder="Type Electron code here..."></textarea>
+<button (click)="sendToElectron(cmdInput.value)">Send to Electron</button>
